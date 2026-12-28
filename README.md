@@ -20,10 +20,10 @@ findings
 ## Install
 
 ```bash
-pip install git+https://github.com/<you>/promptdiet   # or just clone and run: python -m promptdiet
+pip install git+https://github.com/saketpatankar/promptdiet   # or just clone and run: python -m promptdiet
 ```
 
-Python 3.9+, standard library only.
+Python 3.11+, standard library only.
 
 ## Use
 
